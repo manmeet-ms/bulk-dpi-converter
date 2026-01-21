@@ -1,0 +1,1 @@
+bun add axios bcryptjs cors dayjs dotenv ioredis jsonwebtoken millify nodemon prettier prettier-plugin-tailwindcss spark-md5     @reduxjs/toolkit react-redux

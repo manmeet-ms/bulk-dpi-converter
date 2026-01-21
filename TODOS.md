@@ -1,0 +1,1 @@
+add option to add custom DPI setting and save per user 
